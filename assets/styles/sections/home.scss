@@ -44,6 +44,8 @@
   img {
     width: 148px;
     height: 148px;
+    object-fit: cover;
+    object-position: center 30%;
     background-color: get-light-color('bg-secondary');
     padding: 5px;
     margin-bottom: 10px;
@@ -101,6 +103,9 @@
       width: 140px;
       max-width: 50%;
       height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center 30%;
     }
 
     .greeting {

@@ -31,9 +31,3 @@ socialLinks:
 - name: LinkedIn
   icon: "fab fa-linkedin"
   url: "http://www.linkedin.com/in/charlotte-zhao0111"
-
-# You can put custom buttons to link your relevant resources.
-# For example, you can put link for your resume.
-resourceLinks:
-- title: "Resume"
-  url: "https://charlottenotsherlock.github.io/Resume/"

@@ -13,55 +13,83 @@ section:
 buttons:
 - name: All
   filter: "all"
-- name: Data Analysis
+- name: Data
   filter: "data"
-- name: Programming
-  filter: "programming"
 - name: Visualization
   filter: "visualization"
-- name: Web
-  filter: "web"
-- name: Tools
-  filter: "tools"
+- name: Journalism
+  filter: "journalism"
+- name: Multimedia
+  filter: "multimedia"
+- name: "Tools & Publishing"
+  filter: "tools-publishing"
 
 # Your Skills.
-# Give a summary of you each skill in the summary section.
 skills:
 - name: Python
   icon: "fa-brands fa-python"
-  summary: "Primary language for data collection, cleaning, and analysis; used for scrapers and repeatable reporting workflows."
-  categories: ["programming"]
-  url: "https://www.python.org/"
-
-- name: Pandas
-  icon: "fa-solid fa-table"
-  summary: "Cleaning, joining, and analyzing structured datasets for reporting and interactive visualizations."
-  categories: ["data", "programming"]
-  url: "https://pandas.pydata.org/"
-
-- name: LXML / XPath / BeautifulSoup
-  icon: "fa-solid fa-code"
-  summary: "Parsing HTML and XML sources to extract election, healthcare, and non-profit data reliably."
-  categories: ["data", "programming"]
-
-- name: Web Scraping
-  icon: "fa-solid fa-spider"
-  summary: "Building reusable scrapers and data-collection pipelines from HTML, PDF, and XML sources."
   categories: ["data"]
 
-- name: Data Visualization (Datawrapper)
-  icon: "fa-solid fa-chart-line"
-  summary: "Designing accessible charts and interactive graphics that make complex disparities legible to general audiences."
-  categories: ["data", "visualization"]
-  url: "https://www.datawrapper.de/"
+- name: pandas
+  icon: "fa-solid fa-table"
+  categories: ["data"]
 
-- name: HTML / CSS
-  icon: "fa-brands fa-html5"
-  summary: "Publishing data stories and whitepapers as production-ready websites on GitHub Pages."
-  categories: ["web"]
+- name: Web scraping (lxml, XPath, Beautiful Soup)
+  icon: "fa-solid fa-spider"
+  categories: ["data"]
+
+- name: HTML, XML & PDF parsing
+  icon: "fa-solid fa-file-code"
+  categories: ["data"]
+
+- name: Data cleaning & analysis
+  icon: "fa-solid fa-magnifying-glass-chart"
+  categories: ["data"]
+
+- name: D3.js
+  icon: "fa-solid fa-chart-line"
+  categories: ["visualization"]
+
+- name: Interactive graphics
+  icon: "fa-solid fa-chart-simple"
+  categories: ["visualization"]
+
+- name: Accessible chart design
+  icon: "fa-solid fa-universal-access"
+  categories: ["visualization"]
+
+- name: Reporting & writing
+  icon: "fa-solid fa-pen-nib"
+  categories: ["journalism"]
+
+- name: Interviewing
+  icon: "fa-solid fa-microphone"
+  categories: ["journalism"]
+
+- name: Fact-checking
+  icon: "fa-solid fa-check-double"
+  categories: ["journalism"]
+
+- name: Public records research
+  icon: "fa-solid fa-magnifying-glass"
+  categories: ["journalism"]
+
+- name: AP Style
+  icon: "fa-solid fa-book"
+  categories: ["journalism"]
+
+- name: Adobe Premiere Pro
+  icon: "fa-solid fa-film"
+  categories: ["multimedia"]
+
+- name: Adobe Audition
+  icon: "fa-solid fa-headphones"
+  categories: ["multimedia"]
 
 - name: Git & GitHub
   icon: "fa-brands fa-git-alt"
-  summary: "Version control, collaboration, and deploying static data journalism projects."
-  categories: ["tools"]
-  url: "https://github.com/charlottenotsherlock"
+  categories: ["tools-publishing"]
+
+- name: GitHub Pages
+  icon: "fa-brands fa-github"
+  categories: ["tools-publishing"]

@@ -9,10 +9,12 @@
   {{ end }}
   <h5 class="card-title">
     {{ if and ._detailsID .url }}<a href="{{ .url }}" title="{{ .name }}" target="_blank" rel="noopener">{{ end }}
-    {{ if and (not .logo) .icon }}<span class="{{ .icon }}"> {{ .name }}</span>{{ else }}{{ .name }}{{ end }}
+    {{ if and (not .logo) .icon }}<i class="{{ .icon }} skill-icon" aria-hidden="true"></i>{{ .name }}{{ else }}{{ .name }}{{ end }}
     {{ if and ._detailsID .url }}</a>{{ end }}
   </h5>
 </div>
+{{ with .summary }}
 <div class="card-body text-justify pt-1 pb-1">
-  <p class="card-text">{{ .summary | markdownify }}</p>
+  <p class="card-text">{{ . | markdownify }}</p>
 </div>
+{{ end }}
