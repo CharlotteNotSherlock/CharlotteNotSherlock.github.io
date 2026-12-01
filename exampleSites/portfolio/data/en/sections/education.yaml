@@ -16,10 +16,11 @@ degrees:
     name: Columbia University
     url: https://journalism.columbia.edu/
   customSections:
-  - name: Location
-    content: New York, NY
   - name: Focus
-    content: Intensive data journalism and computation program focusing on Python, data analysis, and web scraping.
+    content: |
+      My master's project followed women and queer immigrants in New York who do feminist, queer stand-up in Mandarin. I wanted to know what it means to be funny, and to be understood, in your first language, thousands of miles from home.
+
+      I came back to Pulitzer Hall in 2026 for the Lede Program to learn Python and web scraping. I'd always interviewed people. Now I interview datasets too.
 
 - name: B.A. in Media and Advertisement
   icon: fa-university
@@ -27,7 +28,6 @@ degrees:
     name: University of North Carolina at Chapel Hill
     url: https://www.unc.edu/
   customSections:
-  - name: Location
-    content: Chapel Hill, NC
   - name: Focus
-    content: Focused on media, advertisement studies, and broadcast journalism.
+    content: |
+      I majored in Media and Journalism at the Hussman School of Journalism and Media, where I trained as a multimedia journalist (MMJ): shooting, writing, and editing my own stories. I also learned what it's like to work in broadcast and TV news.

@@ -15,9 +15,11 @@
         {{ $mostRecentPosition := index (first 1 .positions) 0}}
         <div class="company-heading">
             <h5>{{ if .company.url }}<a href={{.company.url}} title="{{ .company.name }}" target="_blank" rel="noopener">{{ .company.name }}</a>{{ else }}{{ .company.name }}{{ end }}</h5>
+            {{ if $oldestPosition.start }}
             <p class="text-muted">
                 {{ $oldestPosition.start }} - {{ if $mostRecentPosition.end }}{{ $mostRecentPosition.end }}{{ else }}{{ i18n "present" }}{{ end }}
             </p>
+            {{ end }}
         </div>
         {{ with .company.location }}
         <p class="text-muted">
@@ -34,7 +36,9 @@
     {{ range $index,$position:= .positions }}
         <div class="company-heading">
             <h5 class="designation">{{ $position.designation }}</h5>
+            {{ if $position.start }}
             <p class="text-muted">{{ $position.start }} - {{if $position.end }} {{ $position.end }} {{else}} {{ i18n "present" }} {{end}}</p>
+            {{ end }}
         </div>
         <!-- Add the responsibilities handled at this position. Also accept
              alternate data keys such as "what I do" and `whatIDo`. -->
