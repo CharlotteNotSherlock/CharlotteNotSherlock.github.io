@@ -26,6 +26,13 @@
 
     .card-body {
       padding: 0.7rem;
+
+      p {
+        display: -webkit-box;
+        overflow: hidden;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3;
+      }
     }
   }
 
@@ -43,6 +50,10 @@
 
   .project-tags-holder {
     width: 70%;
+
+    .badge {
+      text-transform: capitalize;
+    }
   }
 
   .project-btn-holder {

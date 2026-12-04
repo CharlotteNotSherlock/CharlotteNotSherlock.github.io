@@ -4,7 +4,8 @@
       {{- $target := .target | default "blank" -}}
       {{- $targetAttr := "_blank" -}}
       {{- if eq $target "self" -}}{{- $targetAttr = "_self" -}}{{- end -}}
-      {{- $projectURL := .url -}}
+      {{- $title := .title | default .name -}}
+      {{- $projectURL := .link | default .url -}}
       {{- if $projectURL -}}
         {{- $projectURL = partial "helpers/get-page-url.html" $projectURL -}}
       {{- end -}}
@@ -18,7 +19,7 @@
           {{ if ne $imageImage.MediaType.SubType "svg" }}
           {{ $imageImage = $imageImage.Fit "500x500" }}
           {{ end }}
-          <img class="card-img-top" src="{{ $imageImage.RelPermalink }}" alt="{{ .name }}" loading="lazy" {{ if ne
+          <img class="card-img-top" src="{{ $imageImage.RelPermalink }}" alt="{{ $title }}" loading="lazy" {{ if ne
             $imageImage.MediaType.SubType "svg" }}width="{{ $imageImage.Width }}" height="{{ $imageImage.Height }}" {{
             end }} />
           {{ end }}
@@ -41,7 +42,7 @@
               {{ if ne $logoImage.MediaType.SubType "svg" }}
               {{ $logoImage = $logoImage.Fit "24x24" }}
               {{ end }}
-              <img class="card-img-xs" src="{{ $logoImage.RelPermalink }}" alt="{{ .name }}" {{ if ne
+              <img class="card-img-xs" src="{{ $logoImage.RelPermalink }}" alt="{{ $title }}" {{ if ne
                 $logoImage.MediaType.SubType "svg" }}width="{{ $logoImage.Width }}" height="{{ $logoImage.Height }}" {{
                 end }} />
               {{ end }}
@@ -49,12 +50,14 @@
 
               {{ end }}
 
-              <h5 class="card-title mb-0">{{ .name }}</h5>
+              <h5 class="card-title mb-0">{{ $title }}</h5>
             </div>
+            {{ if or .role .timeline }}
             <div class="sub-title">
               <span>{{ .role }}</span>
               <span>{{ .timeline }}</span>
             </div>
+            {{ end }}
           </div>
         </div>
       </a>
@@ -83,7 +86,7 @@
             {{ if .repo }}
             <!-- Place this tag where you want the button to render. -->
             <a class="github-button project-btn d-none" href="{{ .repo }}" data-icon="octicon-standard"
-              data-show-count="true" aria-label="Star {{ .name }}">{{ i18n "project_star" }}</a>
+              data-show-count="true" aria-label="Star {{ $title }}">{{ i18n "project_star" }}</a>
             {{ else if $projectURL }}
             <span>
               <a class="btn btn-outline-info btn-sm" href="{{ $projectURL }}" target="{{ $targetAttr }}" rel="noopener">{{ i18n "project_details" }}</a>

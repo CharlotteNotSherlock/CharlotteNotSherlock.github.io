@@ -1,6 +1,6 @@
 # section information
 section:
-  name: Data Journalism Projects
+  name: "Projects & Publications"
   id: projects
   enable: true
   weight: 5
@@ -12,25 +12,44 @@ section:
 buttons:
 - name: All
   filter: "all"
-- name: Animal Welfare
-  filter: "animal-welfare"
-- name: Health
-  filter: "health"
+- name: Audio
+  filter: "audio"
+- name: Data
+  filter: "data"
+- name: Video
+  filter: "video"
+- name: Writing
+  filter: "writing"
 
-# your projects
+# Project entries. Each entry supports:
+# title, image, summary, link, tags (tags may include multiple filters).
 projects:
-- name: "The Digital Divide in New York State's Animal Welfare Marketing"
-  logo: "fa-solid fa-paw"
-  role: Lead Data Journalist & Developer
-  timeline: "Jun 2026 - Jul 2026"
-  url: https://charlottenotsherlock.github.io/New-York-State-Animal-Welfare-Marketing/
-  summary: "Scraped, cleaned, and analyzed social media metrics and financial records of dozens of New York State animal shelters using Python (Pandas, LXML, XPath). Investigated structural disparities in content production capacity between grassroots and well-funded non-profits, then designed interactive data visualizations and deployed the whitepaper as a production-ready website on GitHub Pages."
-  tags: ["data-journalism", "animal-welfare", "python"]
+- title: "The Digital Divide in New York State's Animal Welfare Marketing"
+  image: images/sections/projects/digital-divide-cover.png
+  summary: "Scraped, cleaned, and analyzed Instagram metrics and financial records from dozens of New York State animal shelters to examine how content-production capacity shapes visibility."
+  link: https://charlottenotsherlock.github.io/New-York-State-Animal-Welfare-Marketing/
+  tags: ["data", "writing"]
 
-- name: "Mapping China's Gender-Affirming Care Market"
-  logo: "fa-solid fa-map-location-dot"
-  role: Lead Data Journalist & Developer
-  timeline: "Jul 2026 - Present"
-  url: https://charlottenotsherlock.github.io/Transgender-Healthcare-Access-Across-China/
-  summary: "Mapped geographic disparities in transgender healthcare supply across China, examining how uneven provider distribution and access constraints shape alternative pathways to care. Building interactive data visualizations to illustrate regional disparities in access."
-  tags: ["data-journalism", "health", "visualization"]
+- title: "Mapping China's Gender-Affirming Care Market"
+  image: images/sections/projects/gender-affirming-care-cover.png
+  summary: "Mapped geographic disparities in transgender healthcare supply across China and examined how uneven provider distribution and access constraints shape pathways to care."
+  link: https://charlottenotsherlock.github.io/Transgender-Healthcare-Access-Across-China/
+  tags: ["data", "writing"]
+
+- title: "Placeholder Audio Project"
+  image: images/sections/projects/placeholder-audio.svg
+  summary: "Replace this with a short description of an audio story, podcast episode, or radio piece. Summaries are clamped to three lines."
+  link: https://example.com
+  tags: ["audio", "writing"]
+
+- title: "Placeholder Video Project"
+  image: images/sections/projects/placeholder-video.svg
+  summary: "Replace this with a short description of a video, broadcast segment, or multimedia project."
+  link: https://example.com
+  tags: ["video", "writing"]
+
+- title: "Placeholder Writing Project"
+  image: images/sections/projects/placeholder-writing.svg
+  summary: "Replace this with a short description of a written feature, investigation, or essay."
+  link: https://example.com
+  tags: ["writing"]

@@ -14,7 +14,7 @@
   <div class="container ms-auto text-center">
     <div class="btn-group flex-wrap" role="group" id="project-filter-buttons-{{ $sectionID }}">
       {{ range .buttons }}
-      <button type="button" class="btn btn-dark project-filtr-control" data-filter="{{ .filter }}" data-section="{{ $sectionID }}">
+      <button type="button" class="btn btn-dark project-filtr-control{{ if eq .filter "all" }} active{{ end }}" data-filter="{{ .filter }}" data-section="{{ $sectionID }}"{{ if eq .filter "all" }} aria-pressed="true"{{ else }} aria-pressed="false"{{ end }}>
         {{ .name }}
       </button>
       {{ end }}

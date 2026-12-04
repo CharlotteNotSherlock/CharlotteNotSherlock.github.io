@@ -12,6 +12,19 @@ document.addEventListener('DOMContentLoaded', () => {
     if (cardHolder != null && cardHolder.children.length !== 0) {
       // Create a unique selector for this section's controls
       const controlsSelector = `.project-filtr-control[data-section="${sectionId}"]`
+      const controls = document.querySelectorAll(controlsSelector)
+
+      controls.forEach((control) => {
+        control.addEventListener('click', () => {
+          controls.forEach((item) => {
+            item.classList.remove('active')
+            item.setAttribute('aria-pressed', 'false')
+          })
+          control.classList.add('active')
+          control.setAttribute('aria-pressed', 'true')
+        })
+      })
+
       // eslint-disable-next-line no-new
       new Filterizr(container, {
         layout: 'sameWidth',
